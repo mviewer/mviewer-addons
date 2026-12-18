@@ -102,7 +102,8 @@ Ces propriétés supplémentaires ne sont pas obligatoires mais peuvent permettr
 {
 ...
 "dataSeparator":";",
-"updateOnChange": true
+"updateOnChange": true,
+"defaultValues": ["Finistère","Morbihan"]
 }
 ```
 
@@ -117,6 +118,8 @@ Ainsi, si notre attribut `marché` de type liste (combobox) est configuré `upda
 
 Vous aurez un exemple ici de configration :  [exemple pour l'image précédente](https://github.com/geobretagne/mviewer/blob/master/addons/filter/config.json#L22-L47).
 
+* defaultValues
+Cette propriété facultative permet de définir une ou plusieurs valeurs sélectionnées par défaut lors de l'initialisation du filtre. Les valeurs doivent être renseignées dans un tableau délimité par des crochets []. Chaque valeur doit être entourée de guillemets doubles (") et les valeurs doivent être séparées par une virgule.
 
 **4. Ajouter des boutons pour télécharger les données filtrées (uniquement pour les source WFS)**
 

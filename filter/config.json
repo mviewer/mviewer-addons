@@ -63,7 +63,8 @@
                 "attribut": "dep",
                 "type": "button",
                 "label": "Départements",
-                "updateOnChange": true
+                "updateOnChange": false,
+                "defaultValues": ["Finistère","Morbihan"]
               },
               {
                 "attribut": "ville",
